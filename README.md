@@ -44,7 +44,7 @@ Python, pandas, NumPy, matplotlib, scipy, scikit-learn.
 Some aspects of the eye-tracking preprocessing and feature engineering workflow were inspired by publicly available Kaggle notebooks using the EyeT4Empathy dataset. The analysis pipeline and modeling approach were adapted and extended for the present project.
 
 Reference:
-- [Eye-t4 Empathy - Weekend Project]([LINK](https://www.kaggle.com/code/mahendrasinghrajpoot/eye-t4-empathy-weekend-project))
+- [Eye-t4 Empathy - Weekend Project](https://www.kaggle.com/code/mahendrasinghrajpoot/eye-t4-empathy-weekend-project)
 
 ## Disclaimer
 
